@@ -50,3 +50,6 @@ python demo.py
 The demo starts a local server, authenticates the client, displays the quota balance, obtains and verifies a signed timestamp, then demonstrates a rejected request after the one-timestamp quota is exhausted.
 
 The demonstration account is `stefano`, with password `foc-demo-password`.
+
+
+Authors Daniele Palumbo and Stefano Santomaggio

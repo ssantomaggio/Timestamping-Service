@@ -51,5 +51,7 @@ The demo starts a local server, authenticates the client, displays the quota bal
 
 The demonstration account is `stefano`, with password `foc-demo-password`.
 
+## Authors
 
-Authors Daniele Palumbo and Stefano Santomaggio
+- **Daniele Palumbo** — [@danpalu2](https://github.com/danpalu2)
+- **Stefano Santomaggio** — [@ssantomaggio](https://github.com/ssantomaggio)
